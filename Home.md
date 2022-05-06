@@ -6,5 +6,6 @@ Welcome to the Discord wiki!
 
 * [MVP List]()
 * [Schema]()
-* [Schema]()
-* [Schema]()
+* [Sample State]()
+* [Frontend routes and components]()
+* [Backend routes]()
