@@ -4,7 +4,7 @@ Welcome to the Discord wiki!
 
 [Discord Live]()
 
-* [MVP List]()
+* [MVP List](https://github.com/bbui195/Discord/wiki/MVP-List)
 * [Schema]()
 * [Sample State]()
 * [Frontend routes and components]()
