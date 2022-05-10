@@ -8,4 +8,4 @@ Welcome to the Discord wiki!
 * [Schema](https://github.com/bbui195/Discord/wiki/Schema)
 * [Sample State](https://github.com/bbui195/Discord/wiki/Sample-State)
 * [Frontend routes and components](https://github.com/bbui195/Discord/wiki/Frontend-Routes)
-* [Backend routes](https://github.com/bbui195/Discord/wiki/Backend-Routes#messages)
+* [Backend routes](https://github.com/bbui195/Discord/wiki/Backend-Routes)
