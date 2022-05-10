@@ -12,6 +12,11 @@
 + `POST /api/users` - sign up
 + `PATCH /api/users/:userId` - edit user settings
 
+### `friends`
++ `GET /api/friends` - returns list of current user's friends
++ `POST /api/friends` - send/accept friend request
++ `DELETE /api/friends/:userId` - remove friend/reject friend request
+
 ### `session`
 + `POST /api/session` - log in
 + `DELETE /api/session` - log out
