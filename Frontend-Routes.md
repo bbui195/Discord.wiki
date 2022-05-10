@@ -2,6 +2,11 @@
 
 + `/`
   + `Splash`
+  + `App`
+    + `ServerIndex`
+      + `ServerIndexItem`
+    + `DirectMessageIndex`
+      + `DirectMessageItem`
 + `/login`
   + `SessionForm`
 + `/signup`
@@ -9,13 +14,16 @@
 + `/settings`
   + `UserSettings`
 + `/friends`
-  + `FriendsIndex`
+  + `FriendIndex`
+    + `FriendIndexItem`
 + `/users/:userId`
   + `DirectMessageShow`
     + `MessageIndex`
       + `MessageIndexItem`
 + `/servers/:serverId`
   + `ServerShow`
+    + `ChannelIndex`
+      + `ChannelIndexItem`
 + `/servers/:serverId/edit`
   + `ServerSettings`
 + `/servers/:serverId/channels/:channelId`
@@ -24,3 +32,5 @@
       + `MessageIndexItem`
 + `/channels/:channelId/edit`
   + `ChannelSettings`
+
+Note: `/` will show `Splash` if not logged and `App` if logged in
