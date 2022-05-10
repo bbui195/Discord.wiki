@@ -90,7 +90,9 @@
         login: ["Incorrect login credentials"]
     },
     ui: {
-
+        creatingServer: true/false,
+        creatingChannel: true/false,
+        viewingProfile: userId/null,
     }
 }
 ```
