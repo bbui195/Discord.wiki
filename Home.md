@@ -7,5 +7,5 @@ Welcome to the Discord wiki!
 * [MVP List](https://github.com/bbui195/Discord/wiki/MVP-List)
 * [Schema](https://github.com/bbui195/Discord/wiki/Schema)
 * [Sample State](https://github.com/bbui195/Discord/wiki/Sample-State)
-* [Frontend routes and components]()
+* [Frontend routes and components](https://github.com/bbui195/Discord/wiki/Frontend-Routes)
 * [Backend routes]()
