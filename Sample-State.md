@@ -90,8 +90,7 @@
         login: ["Incorrect login credentials"]
     },
     ui: {
-        currentChannel: 123/null,
-        currentDm: 123/null
+
     }
 }
 ```
