@@ -35,6 +35,7 @@
 + `DELETE /api/channels/:channel_id` - delete a channel
 
 ### `messages`
++ `GET /api/messages/:user_id` - returns all direct messages between the current user and user with user_id id
 + `POST /api/messages` - creates a message
 + `PATCH /api/messages/:message_id` - edit a message
 + `DELETE /api/messages/:message_id` - delete a message
