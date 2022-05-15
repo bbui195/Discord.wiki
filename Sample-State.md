@@ -87,7 +87,10 @@
         currentUserId: 123
     },
     errors: {
-        session: ["Incorrect login credentials"]
+        session: {
+            username: "required",
+            password: "invalid"
+        }
     },
     ui: {
         creatingServer: true/false,
