@@ -2,7 +2,7 @@ Welcome to the Discord wiki!
 
 # Discord Design Documents
 
-[Discord Live]()
+[Discord Live](https://spicord.herokuapp.com/)
 
 * [MVP List](https://github.com/bbui195/Discord/wiki/MVP-List)
 * [Schema](https://github.com/bbui195/Discord/wiki/Schema)
