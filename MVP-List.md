@@ -1,6 +1,6 @@
 # MVP List
 
-[NAME OF APP], a Discord clone, is a messaging application that allows users to create servers and chat with friends.
+Spicord, a Discord clone, is a messaging application that allows users to create servers and chat with friends.
 
 ### 1. Hosting on Heroku ()
 ### 2. New account creation, login, and guest/demo login (2 days)
