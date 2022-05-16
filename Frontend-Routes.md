@@ -5,8 +5,12 @@
   + `App`
     + `ServerIndex`
       + `ServerIndexItem`
-    + `DirectMessageIndex`
-      + `DirectMessageItem`
+    + `Home`
+      + `DirectMessageIndex`
+        + `DirectMessageItem`
+      + `Friends`
+        + `FriendsIndex`
+          + `FriendsIndexItem`
 + `/login`
   + `SessionForm`
 + `/signup`
