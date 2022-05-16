@@ -13,7 +13,8 @@ column name     | data type | details
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 * `has_many servers_owned`
-* `has_many servers`
+* `has_many user_servers`
+* `has_many servers through user_servers`
 * `has_many friends`
 * `has_many messages_sent`
 * `has_many messages_received` for direct messages
@@ -31,7 +32,24 @@ column name     | data type | details
 * index on `owner_id`
 * `belongs_to owner`
 * `has_many channels`
-* `has_many users`
+* `has_many user_servers`
+* `has_many users through user_servers`
+
+## `user_servers`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id`              | integer   | not null, primary key
+`user_id`            | integer    | not null, indexed, foreign key
+`server_id`        | integer   | not null, indexed, foreign key
+`created_at`      | datetime  | not null
+`updated_at`      | datetime  | not null
+
+* `user_id` references `users`
+* `server_id` references `servers`
+* index on `user_id`
+* index on `server_id`
+* `belongs_to user`
+* `belongs_to server`
 
 ## `channels`
 column name     | data type | details
