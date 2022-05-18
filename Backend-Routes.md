@@ -23,10 +23,10 @@
 
 ### `servers`
 + `GET /api/servers` - returns list of servers the user is in
-+ `GET /api/servers/:server_id` - returns server information including a list of channels in the server
++ `GET /api/servers/:id` - returns server information including a list of channels in the server
 + `POST /api/servers` - creates a server
-+ `PATCH /api/servers/:server_id` - edit a server
-+ `DELETE /api/servers/:server_id` - delete a server
++ `PATCH /api/servers/:id` - edit a server
++ `DELETE /api/servers/:id` - delete a server
 
 ### `channels`
 + `GET /api/channels/:channel_id` - returns channel information
