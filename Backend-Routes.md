@@ -27,8 +27,8 @@
 + `POST /api/servers` - creates a server
 + `PATCH /api/servers/:id` - update a server
 + `DELETE /api/servers/:id` - delete a server
-+ `POST /api/servers/join` - join a server
-+ `DELETE /api/servers/leave` - leave a server
++ `POST /api/servers/join/:id` - join a server
++ `DELETE /api/servers/leave/:id` - leave a server
 
 ### `channels`
 + `GET /api/channels/:channel_id` - returns channel information
