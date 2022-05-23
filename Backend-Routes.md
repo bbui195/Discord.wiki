@@ -27,7 +27,7 @@
 + `POST /api/servers` - creates a server
 + `PATCH /api/servers/:id` - update a server
 + `DELETE /api/servers/:id` - delete a server
-+ `GET /api/servers/all` - returns list of all public servers the user is not in
++ `GET /api/servers/browse/all` - returns list of all public servers the user is not in
 + `POST /api/servers/join/:id` - join a server
 + `DELETE /api/servers/leave/:id` - leave a server
 
