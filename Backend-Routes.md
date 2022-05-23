@@ -32,10 +32,10 @@
 + `DELETE /api/servers/leave/:id` - leave a server
 
 ### `channels`
-+ `GET /api/channels/:channel_id` - returns channel information
++ `GET /api/channels/:id` - returns channel information
 + `POST /api/channels` - creates a channel
-+ `PATCH /api/channels/:channel_id` - update a channel
-+ `DELETE /api/channels/:channel_id` - delete a channel
++ `PATCH /api/channels/:id` - update a channel
++ `DELETE /api/channels/:id` - delete a channel
 
 ### `messages`
 + `GET /api/messages/:user_id` - returns all direct messages between the current user and user with user_id id
